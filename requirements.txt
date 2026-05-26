@@ -1,0 +1,8 @@
+# requirements.txt
+# Install with:  pip install -r requirements.txt
+
+torch>=2.0.0          # deep learning framework
+torchvision>=0.15.0   # datasets (CIFAR-10), models (ResNet50), transforms
+matplotlib>=3.7.0     # plotting loss and accuracy curves
+numpy>=1.24.0         # array operations (used in unnormalize for display)
+Pillow>=9.5.0         # image loading (used internally by torchvision)
